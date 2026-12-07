@@ -20,7 +20,7 @@ from the cited source, then run `python -m app.tier_a_pipeline`.
 | RAIL | Train Speeds & Capacity | FY2025-26 | FY2025-26 | no (err) | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
 | POW | Industrial Tariffs | FY2025-26 | FY2025-26 | yes | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
 | POW | Discom Financial Health | FY2025-26 | FY2025-26 | no (err) | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
-| POW | Power Availability | FY2025-26 | FY2025-26 | yes | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
+| POW | Power Availability | FY2025-26 | FY2025-26 | no (err) | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
 
 ## Source URLs
 

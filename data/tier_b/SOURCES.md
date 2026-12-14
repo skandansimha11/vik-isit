@@ -19,8 +19,8 @@ from the cited source, then run `python -m app.tier_b_pipeline`.
 | SKILL | Apprenticeship Utilisation | FY2025-26 | FY2025-26 | no (403) | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
 | SKILL | Job Creation | FY2025-26 | FY2025-26 | no (403) | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
 | ROAD | Logistics Cost % | FY2025-26 | FY2025-26 | no (403) | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
-| ROAD | Highway Construction | FY2025-26 | FY2025-26 | no (err) | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
-| ROAD | Modal Share | FY2025-26 | FY2025-26 | no (err) | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
+| ROAD | Highway Construction | FY2025-26 | FY2025-26 | yes | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
+| ROAD | Modal Share | FY2025-26 | FY2025-26 | yes | confirm - latest rows are Estimated/BudgetEstimate (see GAPS.md) |
 
 ## Source URLs
 
